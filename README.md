@@ -33,6 +33,7 @@ Mac apps from makers we like.
 | App | What it does | Deal |
 | --- | --- | --- |
 | [BoltAI](https://boltai.com/pricing) | The native AI workspace for Mac and iPhone: chats, agents and projects with ChatGPT, Claude, Gemini and local models. | **40% off** with code **`BFCM2026`**: Pro ~~$99~~ **$59**, Lifetime ~~$399~~ **$239**, until December 1, 2026 |
+| [Taskade](https://www.taskade.com/pricing) | Taskade Genesis builds a working app from one prompt. Taskade EVE runs agents and automations in the workspace on web, Mac, and mobile. | **30% off** the first invoice on yearly plans with code **`CYBER`** for new subscribers through December 31, 2026. Max monthly qualifies. Monthly Starter, Pro, and Business excluded. |
 
 ---
 
